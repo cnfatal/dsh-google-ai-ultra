@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Google AI Ultra",
+    "description": "Connects DeepSeek Harness to Google AI Ultra models through pi-ai using OAuth and DPoP."
+  }
+}
